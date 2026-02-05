@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Sagrado Feminino na Passarela | Em Cima da Hora 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Cinzel:wght@400;600;700;900&family=Crimson+Text:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --vermelho-vinho: #5C0A0A;
+            --vermelho-profundo: #3D0606;
+            --dourado-rico: #D4AF37;
+            --dourado-claro: #F4D03F;
+            --preto: #0D0000;
+            --branco: #FFFFFF;
+            --creme: #F5F1E8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Spectral', serif;
+            background: var(--preto);
+            color: var(--creme);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* Header Hero com a imagem de fundo */
+        .header-hero {
+            position: relative;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #3D0606 0%, #5C0A0A 50%, #3D0606 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 3rem 2rem;
+            overflow: hidden;
+        }
+
+        .header-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 15% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 85% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 40%);
+            pointer-events: none;
+        }
+
+        /* Símbolos decorativos */
+        .header-hero::after {
+            content: '✦';
+            position: absolute;
+            font-size: 25rem;
+            color: rgba(212, 175, 55, 0.03);
+            animation: rotate 80s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .logo-escola {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            color: var(--dourado-rico);
+            letter-spacing: 0.15em;
+            margin-bottom: 3rem;
+            font-weight: 700;
+            position: relative;
+            z-index: 1;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        .titulo-principal {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3rem, 10vw, 7rem);
+            font-weight: 900;
+            line-height: 1;
+            color: var(--dourado-rico);
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease-out 0.3s both;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .subtitulo-hero {
+            font-family: 'Crimson Text', serif;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+            color: var(--creme);
+            font-weight: 400;
+            margin-bottom: 3rem;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease-out 0.5s both;
+        }
+
+        .texto-introducao {
+            max-width: 900px;
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            line-height: 2;
+            color: var(--creme);
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease-out 0.7s both;
+            text-align: center;
+            font-weight: 300;
+        }
+
+        .letra-capitular {
+            font-family: 'Playfair Display', serif;
+            font-size: 5em;
+            line-height: 1;
+            float: left;
+            margin: 0 0.1em 0 0;
+            color: var(--dourado-rico);
+            font-weight: 900;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Divisor decorativo */
+        .divider {
+            width: 150px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--dourado-rico), transparent);
+            margin: 4rem auto;
+            position: relative;
+        }
+
+        .divider::before {
+            content: '✦';
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            color: var(--dourado-rico);
+            font-size: 1.2rem;
+            background: var(--preto);
+            padding: 0 1rem;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+
+        .wide-container {
+            max-width: 1400px;
+        }
+
+        /* Seções */
+        .secao {
+            margin-bottom: 8rem;
+        }
+
+        .secao-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .secao-label {
+            font-family: 'Cinzel', serif;
+            font-size: 0.85rem;
+            color: var(--dourado-rico);
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .secao-titulo {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 900;
+            color: var(--dourado-rico);
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        .secao-subtitulo {
+            font-size: clamp(1.1rem, 2vw, 1.4rem);
+            color: rgba(245, 241, 232, 0.85);
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.9;
+            font-weight: 300;
+        }
+
+        /* Conteúdo de texto */
+        .texto-conteudo {
+            font-size: 1.15rem;
+            line-height: 2;
+            color: var(--creme);
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .texto-conteudo strong {
+            color: var(--dourado-claro);
+            font-weight: 500;
+        }
+
+        .texto-conteudo em {
+            color: var(--dourado-rico);
+        }
+
+        /* Box de citação/destaque */
+        .quote-box {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.08) 0%, rgba(92, 10, 10, 0.2) 100%);
+            border-left: 4px solid var(--dourado-rico);
+            padding: 2.5rem 3rem;
+            margin: 3rem 0;
+            border-radius: 0 8px 8px 0;
+            position: relative;
+        }
+
+        .quote-box::before {
+            content: '"';
+            position: absolute;
+            font-family: 'Playfair Display', serif;
+            font-size: 8rem;
+            color: rgba(212, 175, 55, 0.1);
+            top: -1rem;
+            left: 1rem;
+            line-height: 1;
+        }
+
+        .quote-texto {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.4rem;
+            line-height: 1.9;
+            font-style: italic;
+            color: var(--creme);
+            position: relative;
+            z-index: 1;
+            font-weight: 300;
+        }
+
+        .quote-autor {
+            margin-top: 1.5rem;
+            font-size: 1.1rem;
+            color: var(--dourado-rico);
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        /* Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #F5F1E8 0%, #EDE7D9 100%);
+            border: 1px solid rgba(139, 111, 71, 0.2);
+            border-radius: 12px;
+            padding: 2.5rem;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--dourado-rico), var(--dourado-claro));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: var(--dourado-rico);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+        }
+
+        .card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .card-titulo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: #5C0A0A;
+            margin-bottom: 1rem;
+        }
+
+        .card-subtitulo {
+            font-style: italic;
+            color: #8B6F47;
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+            font-weight: 500;
+        }
+
+        .card-texto {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            color: #2D2D2D;
+            font-weight: 400;
+        }
+
+        .card-texto strong {
+            font-weight: 600;
+            color: #5C0A0A;
+        }
+
+        .card-texto em {
+            font-style: italic;
+            color: #8B6F47;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 3rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: linear-gradient(180deg, var(--dourado-rico), var(--vermelho-vinho), var(--dourado-rico));
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 4rem;
+            width: calc(50% - 3rem);
+        }
+
+        .timeline-item:nth-child(odd) {
+            margin-left: 0;
+            margin-right: auto;
+            padding-right: 4rem;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            margin-left: auto;
+            margin-right: 0;
+            padding-left: 4rem;
+            text-align: left;
+        }
+
+        .timeline-marcador {
+            position: absolute;
+            top: 0;
+            width: 20px;
+            height: 20px;
+            background: var(--dourado-rico);
+            border: 4px solid var(--preto);
+            border-radius: 50%;
+            box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.3);
+            z-index: 2;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-marcador {
+            right: -10px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-marcador {
+            left: -10px;
+        }
+
+        .timeline-conteudo {
+            background: linear-gradient(135deg, #F5F1E8 0%, #EDE7D9 100%);
+            border: 1px solid rgba(139, 111, 71, 0.2);
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .timeline-data {
+            font-family: 'Cinzel', serif;
+            color: #8B6F47;
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+
+        .timeline-titulo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            color: #5C0A0A;
+        }
+
+        .timeline-texto {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #2D2D2D;
+            font-weight: 400;
+        }
+
+        /* Box de samba */
+        .samba-container {
+            background: linear-gradient(135deg, rgba(92, 10, 10, 0.4) 0%, rgba(13, 0, 0, 0.6) 100%);
+            border: 2px solid var(--dourado-rico);
+            border-radius: 15px;
+            padding: 4rem 3rem;
+            margin: 4rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .samba-container::before {
+            content: '♪';
+            position: absolute;
+            font-size: 18rem;
+            color: rgba(212, 175, 55, 0.04);
+            top: -3rem;
+            right: -2rem;
+            line-height: 1;
+        }
+
+        .samba-titulo-box {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .samba-letra {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.3rem;
+            line-height: 2.2;
+            color: var(--creme);
+            white-space: pre-line;
+            position: relative;
+            z-index: 1;
+            font-weight: 300;
+        }
+
+        .samba-refrao {
+            font-weight: 600;
+            color: var(--dourado-claro);
+            font-style: italic;
+            font-size: 1.4rem;
+        }
+
+        .compositores-box {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            font-size: 1rem;
+            color: rgba(245, 241, 232, 0.7);
+            font-style: italic;
+            text-align: center;
+            font-weight: 300;
+        }
+
+        /* Info boxes pequenas */
+        .info-boxes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .info-box {
+            background: linear-gradient(135deg, #F5F1E8 0%, #EDE7D9 100%);
+            border-left: 3px solid var(--dourado-rico);
+            padding: 2rem;
+            border-radius: 6px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .info-box-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .info-box-titulo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #5C0A0A;
+            margin-bottom: 0.8rem;
+        }
+
+        .info-box-texto {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #2D2D2D;
+            font-weight: 400;
+        }
+
+        /* Lista estilizada */
+        .lista-destaque {
+            list-style: none;
+            margin: 2rem 0;
+        }
+
+        .lista-destaque li {
+            padding-left: 2rem;
+            margin-bottom: 1rem;
+            position: relative;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .lista-destaque li::before {
+            content: '✦';
+            position: absolute;
+            left: 0;
+            color: var(--dourado-rico);
+            font-size: 0.9rem;
+        }
+
+        /* Seção especial para Pombagiras */
+        .pombagiras-secao {
+            background: linear-gradient(180deg, transparent 0%, rgba(92, 10, 10, 0.15) 50%, transparent 100%);
+            padding: 5rem 0;
+            margin: 5rem 0;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--preto);
+            padding: 4rem 2rem 3rem;
+            text-align: center;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            margin-top: 6rem;
+        }
+
+        .footer-saudacao {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            color: var(--dourado-rico);
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.2em;
+            font-weight: 700;
+        }
+
+        .footer-info {
+            color: rgba(245, 241, 232, 0.7);
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+            font-weight: 300;
+        }
+
+        .footer-frase-final {
+            margin-top: 2rem;
+            font-style: italic;
+            color: var(--dourado-rico);
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 50px !important;
+                padding-right: 0 !important;
+                text-align: left !important;
+            }
+
+            .timeline-item:nth-child(odd) .timeline-marcador,
+            .timeline-item:nth-child(even) .timeline-marcador {
+                left: 10px;
+            }
+
+            .samba-container {
+                padding: 2.5rem 1.5rem;
+            }
+
+            .quote-box {
+                padding: 2rem 1.5rem;
+            }
+        }
+
+        /* Scroll suave */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Tabela estilizada */
+        .tabela-info {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 2rem 0;
+            background: rgba(92, 10, 10, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .tabela-info th {
+            background: rgba(212, 175, 55, 0.15);
+            color: var(--dourado-rico);
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            padding: 1.2rem;
+            text-align: left;
+            font-size: 0.95rem;
+            letter-spacing: 0.05em;
+        }
+
+        .tabela-info td {
+            padding: 1.2rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            color: var(--creme);
+            font-size: 1.05rem;
+        }
+
+        .tabela-info tr:hover td {
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        /* Menu de Navegação */
+        .menu-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(13, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            z-index: 1000;
+            transform: translateY(-100%);
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .menu-nav.visible {
+            transform: translateY(0);
+        }
+
+        .menu-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0;
+        }
+
+        /* Primeira barra - Logo */
+        .menu-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.8rem 2rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+            position: relative;
+        }
+
+        .menu-logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            color: var(--dourado-rico);
+            letter-spacing: 0.1em;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        /* Segunda barra - Links */
+        .menu-links-container {
+            padding: 0.6rem 2rem;
+        }
+
+        .menu-links {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .menu-link {
+            color: var(--creme);
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            transition: all 0.3s ease;
+            font-weight: 400;
+            white-space: nowrap;
+            cursor: pointer;
+        }
+
+        .menu-link:hover {
+            background: rgba(212, 175, 55, 0.15);
+            color: var(--dourado-rico);
+        }
+
+        .menu-link.active {
+            background: rgba(212, 175, 55, 0.2);
+            color: var(--dourado-rico);
+        }
+
+        /* Botão toggle mobile */
+        .menu-toggle {
+            display: none;
+            position: absolute;
+            right: 2rem;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: var(--dourado-rico);
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        /* Responsivo */
+        @media (max-width: 1024px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .menu-links-container {
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s ease;
+                padding: 0 2rem;
+            }
+
+            .menu-links-container.open {
+                max-height: 600px;
+                padding: 1rem 2rem;
+            }
+
+            .menu-links {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .menu-link {
+                width: 100%;
+                text-align: center;
+                padding: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <nav class="menu-nav" id="menuNav">
+        <div class="menu-container">
+            <!-- Primeira barra: Logo -->
+            <div class="menu-header">
+                <div class="menu-logo">Em Cima da Hora 2026</div>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+            </div>
+            
+            <!-- Segunda barra: Links -->
+            <div class="menu-links-container" id="menuLinksContainer">
+                <div class="menu-links" id="menuLinks">
+                    <a href="#introducao" class="menu-link" onclick="event.preventDefault(); scrollToSection('introducao');">Introdução</a>
+                    <a href="#capitulo-1" class="menu-link" onclick="event.preventDefault(); scrollToSection('capitulo-1');">A geopolítica do samba</a>
+                    <a href="#capitulo-2" class="menu-link" onclick="event.preventDefault(); scrollToSection('capitulo-2');">Sinopse e arquétipo</a>
+                    <a href="#capitulo-3" class="menu-link" onclick="event.preventDefault(); scrollToSection('capitulo-3');">O samba-enredo</a>
+                    <a href="#capitulo-4" class="menu-link" onclick="event.preventDefault(); scrollToSection('capitulo-4');">O despertar de Cavalcanti</a>
+                    <a href="#capitulo-5" class="menu-link" onclick="event.preventDefault(); scrollToSection('capitulo-5');">As Pombagiras</a>
+                    <a href="#capitulo-6" class="menu-link" onclick="event.preventDefault(); scrollToSection('capitulo-6');">Expectativas e preparação</a>
+                    <a href="#conclusao" class="menu-link" onclick="event.preventDefault(); scrollToSection('conclusao');">Conclusão</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER HERO -->
+    <header class="header-hero">
+        <div class="logo-escola">Em Cima da Hora</div>
+        <h1 class="titulo-principal">O Sagrado Feminino<br>na Passarela</h1>
+        <p class="subtitulo-hero">Salve Todas as Marias – Laroyê, Pombagira!</p>
+        <div class="texto-introducao">
+            <span class="letra-capitular">A</span> jornada ancestral da força feminina na passarela. Uma celebração da diversidade, mistério e poder das Pombagiras, rainhas do sagrado, que tecem histórias de resistência, amor e transformação. Laroyê!
+        </div>
+    </header>
+
+    <!-- INTRODUÇÃO -->
+    <div class="container" id="introducao">
+        <section class="secao fade-in-section">
+            <div class="quote-box">
+                <p class="quote-texto">
+                    O Grêmio Recreativo Escola de Samba Em Cima da Hora, baluarte da cultura do bairro de Cavalcanti, na Zona Norte do Rio de Janeiro, prepara para o Carnaval de 2026 uma incursão sem precedentes no universo da espiritualidade afro-brasileira.
+                </p>
+            </div>
+
+            <p class="texto-conteudo">
+                Com o enredo intitulado <strong>"Salve Todas as Marias – Laroyê, Pombagiras!"</strong>, a agremiação propõe uma narrativa que transcende a mera celebração festiva, posicionando-se como um <em>manifesto de resistência cultural, empoderamento feminino e desconstrução de estigmas religiosos</em>.
+            </p>
+
+            <p class="texto-conteudo">
+                Este projeto surge em um momento de profunda renovação institucional para a escola, marcada pela chegada de uma nova liderança administrativa e por uma guinada estética que busca resgatar a tradição da escola em abordar temas de forte apelo social e ancestral.
+            </p>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- A GEOPOLÍTICA DO SAMBA -->
+        <section class="secao fade-in-section" id="capitulo-1">
+            <div class="secao-header">
+                <div class="secao-label">Capítulo I</div>
+                <h2 class="secao-titulo">A geopolítica do samba e a transição de enredo</h2>
+            </div>
+
+            <p class="texto-conteudo">
+                A trajetória da Em Cima da Hora rumo ao Carnaval de 2026 foi caracterizada por uma <strong>mudança estratégica significativa</strong> em seu planejamento artístico. Originalmente, a agremiação havia anunciado o enredo <em>"Socoa-y-Rema – Onde o altar encontra o mar"</em>, assinado pelo carnavalesco Rodrigo Almeida.
+            </p>
+
+            <p class="texto-conteudo">
+                A proposta inicial era uma homenagem à cidade de <strong>Saquarema</strong>, explorando suas belezas naturais, a fé no Círio de Nazaré e a herança dos povos originários da Região dos Lagos. No entanto, após o que a diretoria classificou como uma "criteriosa análise interna", a escola optou pela substituição do tema por uma abordagem voltada às Pombagiras.
+            </p>
+
+            <div class="info-boxes">
+                <div class="info-box">
+                    <span class="info-box-icon">🔄</span>
+                    <h3 class="info-box-titulo">Mudança estratégica</h3>
+                    <p class="info-box-texto">
+                        Decisão reflete reavaliação profunda, buscando conexão mais visceral com a comunidade de Cavalcanti e maior potencial de impacto na Sapucaí.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <span class="info-box-icon">⏰</span>
+                    <h3 class="info-box-titulo">Timing da mudança</h3>
+                    <p class="info-box-texto">
+                        Troca ocorreu a cerca de sete meses do desfile, provocando cancelamento temporário das disputas de samba para adequação à nova sinopse.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <span class="info-box-icon">💰</span>
+                    <h3 class="info-box-titulo">Nova liderança</h3>
+                    <p class="info-box-texto">
+                        Consolidação de Vinícius Drumond como patrono, trazendo expectativa de investimentos mais vultosos em infraestrutura e materiais.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- SINOPSE E RECONSTRUÇÃO -->
+        <section class="secao fade-in-section" id="capitulo-2">
+            <div class="secao-header">
+                <div class="secao-label">Capítulo II</div>
+                <h2 class="secao-titulo">Sinopse e a reconstrução do arquétipo da Pombagira</h2>
+                <p class="secao-subtitulo">
+                    Uma narrativa de desmistificação e celebração das entidades como símbolos de coragem, transformação e ousadia
+                </p>
+            </div>
+
+            <p class="texto-conteudo">
+                O enredo <strong>"Salve Todas as Marias – Laroyê, Pombagiras!"</strong> é uma peça narrativa que busca desmistificar a figura das Pombagiras, frequentemente alvo de preconceitos e associações pejorativas. A sinopse apresenta estas entidades como <em>símbolos de coragem, transformação e ousadia</em>, afirmando-as como mulheres empoderadas e transgressoras que desafiaram as normas sociais ao longo dos séculos.
+            </p>
+
+            <div class="quote-box">
+                <p class="quote-texto">
+                    O texto de Rodrigo Almeida e Anderclébio Macêdo conecta a Pombagira a figuras históricas marginalizadas — como bruxas, curandeiras, feiticeiras e cortesãs — que, apesar de perseguidas, mantiveram seus espíritos inquebrantáveis.
+                </p>
+            </div>
+
+            <p class="texto-conteudo">
+                A <strong>fundamentação teológica</strong> do enredo mergulha nas raízes ancestrais das religiões de matriz africana, especificamente nos cultos Bantus e Angola. O nome <em>Pombagira</em> é apresentado como uma derivação de <strong>Pambu Njila</strong> ou <strong>Bombojira</strong>, que no quimbundo refere-se à força vital que rege os caminhos e as encruzilhadas.
+            </p>
+
+            <p class="texto-conteudo">
+                Esta entidade é descrita como o cruzamento da energia das ruas com a essência invisível da alma humana. A narrativa destaca que ela habita a essência de cada mulher, manifestando-se como a <em>"dama da noite"</em> que aconselha e protege aqueles que buscam ajuda nas encruzilhadas da vida.
+            </p>
+
+            <div class="info-boxes">
+                <div class="info-box">
+                    <span class="info-box-icon">🔥</span>
+                    <h3 class="info-box-titulo">Desconstrução de estereótipos</h3>
+                    <p class="info-box-texto">
+                        O enredo revela a Pombagira como arquétipo de liberdade, longe de representar o mal - é guardiã dos segredos da alma.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <span class="info-box-icon">✊</span>
+                    <h3 class="info-box-titulo">Ato de resistência</h3>
+                    <p class="info-box-texto">
+                        Em contexto de persistente intolerância religiosa, o desfile afirma cultura e promove respeito à diversidade e fé do povo brasileiro.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <span class="info-box-icon">🌍</span>
+                    <h3 class="info-box-titulo">Raízes ancestrais</h3>
+                    <p class="info-box-texto">
+                        Conexão profunda com cultos Bantus e Angola, resgatando o significado original de Pambu Njila - força dos caminhos.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- SAMBA-ENREDO -->
+        <section class="secao fade-in-section" id="capitulo-3">
+            <div class="secao-header">
+                <div class="secao-label">Capítulo III</div>
+                <h2 class="secao-titulo">A sinfonia da gira: disputa e escolha do samba-enredo</h2>
+            </div>
+
+            <p class="texto-conteudo">
+                A definição do hino oficial para 2026 foi um dos momentos mais <strong>efervescentes da temporada</strong> em Cavalcanti. Após uma disputa marcada pela alta qualidade técnica das obras apresentadas, a agremiação optou pela <em>junção de duas parcerias finalistas</em>.
+            </p>
+
+            <p class="texto-conteudo">
+                A obra vencedora unificou um time de <strong>quatorze compositores</strong>, incluindo nomes experientes e estreantes na escola: Caio Ribeiro, Gabrielzinho, Orlando Ambrósio, Marcota de Cavalcante, Serginho Aguiar, Gabriel Simões, Alexandre Reis, Márcio de Deus, Sílvio Romai, Raphael Gravino, Camila Lúcio, Gigi da Estiva, Jorginho da Flor e Mateus Pranto.
+            </p>
+
+            <div class="quote-box">
+                <p class="quote-texto">
+                    A melodia do samba foi concebida para evocar o ambiente de um terreiro, sendo descrita pelos autores como uma "grande gira" e uma "ladainha" tocada a céu aberto.
+                </p>
+                <p class="quote-autor">— Compositores da Em Cima da Hora</p>
+            </div>
+
+            <p class="texto-conteudo">
+                O objetivo era criar uma obra que não apenas contasse o enredo, mas que carregasse o <strong>"axé"</strong> necessário para envolver a comunidade e o público na Sapucaí. Segundo o compositor Serginho Aguiar, <em>a letra comunica com precisão a proposta do carnavalesco, enquanto a melodia serve para prender o ouvinte à narrativa espiritual</em>.
+            </p>
+
+            <div class="samba-container">
+                <div class="samba-titulo-box">
+                    <div class="secao-label">Samba-Enredo 2026</div>
+                    <h3 class="secao-titulo" style="font-size: 2.5rem; margin-bottom: 0;">Salve todas as Marias</h3>
+                </div>
+
+                <div class="samba-letra">
+<span class="samba-refrao">Acorda Exu, Laroyê
+Tem pimenta e dendê
+Pombogira Mojubá</span>
+
+Fiz um pedido aos pés de uma figueira
+Pra saudar Rosa Caveira
+Pambu Njila a girar
+Ganga Dilê, Ganga Dilê, ô Ganga
+Dona das Almas vai quebrar demanda
+Feiticeira dos encantos
+Nunca me deixou sozinho
+No Cruzeiro ou na Calunga
+Meia-noite toca o sino
+
+É lei, é lei, à fogueira, condenada
+Quanto mais o fogo ardia, ela dava gargalhada
+Ê, cacurucaia, é Tata de Angola
+<span class="samba-refrao">Dona Sete Catacumbas é da Em Cima da Hora</span>
+
+Alma cigana, entregue à liberdade
+Te chamam de impura, corpo sem dignidade
+Das cinzas renascida, enfrenta o julgamento
+Leva pro inferno as más línguas do consenso
+É Quitéria, colondina, Rosa Negra e Mortalha
+É Mulambo e Padilha, é menina e navalha
+Na encruzilhada vou oferecer
+Vela preta e vermelha, a champanhe e o padê
+
+Em cada esquina, meu povo vai incorporar
+E Cavalcanti vem baixar nesse Congá
+
+<span class="samba-refrao">Abre a roda
+Em Cima da Hora firma o ponto no tambor
+Acende um toco, dá um pito e um marafo
+Porque a Dona da Casa chegou</span>
+                </div>
+
+                <div class="compositores-box">
+                    <strong>Compositores:</strong> Caio Ribeiro · Gabrielzinho · Orlando Ambrósio · Marcota de Cavalcante · Serginho Aguiar · Gabriel Simões · Alexandre Reis · Márcio de Deus · Sílvio Romai · Raphael Gravino · Camila Lúcio · Gigi da Estiva · Jorginho da Flor · Mateus Pranto
+                </div>
+            </div>
+
+            <p class="texto-conteudo">
+                A letra do samba utiliza uma <strong>linguagem rica em referências litúrgicas e saudações rituais</strong>. Versos como <em>"Acorda Exu, Laroyê / Tem pimenta e dendê"</em> e <em>"Pombogira Mojubá"</em> estabelecem o tom de respeito e devoção desde o início da obra.
+            </p>
+
+            <p class="texto-conteudo">
+                O samba cita nominalmente diversas entidades, reforçando a identidade da escola com a frase <strong>"Dona Sete Catacumbas é da Em Cima da Hora"</strong>. Além disso, aborda temas de superação social: <em>"Te chamam de impura, corpo sem dignidade / Das cinzas renascida, enfrenta o julgamento"</em>. O encerramento com <strong>"A Dona da Casa chegou"</strong> reafirma o protagonismo feminino central do enredo.
+            </p>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- O DESPERTAR DE CAVALCANTI -->
+        <section class="secao fade-in-section" id="capitulo-4">
+            <div class="secao-header">
+                <div class="secao-label">Capítulo IV</div>
+                <h2 class="secao-titulo">O despertar de Cavalcanti: reações da comunidade e ensaios</h2>
+            </div>
+
+            <p class="texto-conteudo">
+                A escolha de um tema ligado à espiritualidade popular gerou um <strong>impacto positivo imediato</strong> no bairro de Cavalcanti. A reforma completa da quadra, realizada sob a nova gestão, serviu como o catalisador para o retorno da autoestima dos componentes.
+            </p>
+
+            <div class="quote-box">
+                <p class="quote-texto">
+                    A comunidade está motivada e o enredo trouxe de volta o "brilho no olhar" das pessoas que vivem o dia a dia da escola.
+                </p>
+                <p class="quote-autor">— Jurandir Batista, Diretor de Carnaval</p>
+            </div>
+
+            <p class="texto-conteudo">
+                O <strong>ensaio de rua</strong> realizado na Rua Laurindo Filho, em frente à quadra, foi um divisor de águas na preparação para 2026. Após semanas ensaiando no Centro do Rio, o retorno às origens permitiu que a comunidade demonstrasse sua real potência vocal.
+            </p>
+
+            <p class="texto-conteudo">
+                Durante o ensaio, houve momentos em que o <em>carro de som silenciou</em> para que os componentes cantassem o samba inteiramente sozinhos, evidenciando que a obra já foi totalmente assimilada pelos moradores do bairro. A interpretação emocional dos componentes, especialmente na ala das baianas e na comissão de frente, reforçou a conexão simbólica com o universo das Pombagiras.
+            </p>
+
+            <div class="info-boxes">
+                <div class="info-box">
+                    <span class="info-box-icon">🏛️</span>
+                    <h3 class="info-box-titulo">Reforma da quadra</h3>
+                    <p class="info-box-texto">
+                        Nova gestão realizou reforma completa, catalisando retorno da autoestima e engajamento da comunidade.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <span class="info-box-icon">🎤</span>
+                    <h3 class="info-box-titulo">Potência vocal</h3>
+                    <p class="info-box-texto">
+                        Carro de som silenciou e componentes cantaram sozinhos, mostrando completa assimilação do samba.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <span class="info-box-icon">❤️</span>
+                    <h3 class="info-box-titulo">Conexão emocional</h3>
+                    <p class="info-box-texto">
+                        Interpretação especial das baianas e comissão de frente reforçou vínculo simbólico com as Pombagiras.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- SEÇÃO DAS POMBAGIRAS -->
+    <div class="pombagiras-secao">
+        <div class="container">
+            <section class="secao fade-in-section" id="capitulo-5">
+                <div class="secao-header">
+                    <div class="secao-label">Capítulo V</div>
+                    <h2 class="secao-titulo">Guia detalhado: história e fundamentos das Pombagiras citadas</h2>
+                    <p class="secao-subtitulo">
+                        O enredo de 2026 é estruturado como um glossário vivo das diversas falanges de Pombagiras que atuam na Umbanda e na Quimbanda
+                    </p>
+                </div>
+
+                <p class="texto-conteudo">
+                    Cada entidade mencionada na sinopse ou no samba-enredo possui uma <strong>história mítica</strong>, um campo de atuação específico e uma iconografia própria que será transposta para as alegorias e fantasias.
+                </p>
+
+                <div class="divider"></div>
+
+                <!-- MARIA PADILHA -->
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3 class="card-titulo">Maria Padilha</h3>
+                        <p class="card-subtitulo">A rainha dos sete cruzeiros</p>
+                        <p class="card-texto">
+                            Maria Padilha é considerada uma das entidades <strong>mais prestigiadas e poderosas</strong> do panteão das Pombagiras. Algumas vertentes de sua lenda conectam sua origem à figura histórica de Maria de Padilla, que viveu na corte espanhola no século XIV e foi amante do rei Pedro I de Castela.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            Na espiritualidade brasileira, ela se manifesta como uma mulher de <em>extrema elegância, sedução e autoridade</em>, sendo a senhora dos amores e dos segredos. Suas cores são o preto e o vermelho, e ela atua em diversas frentes, como a Maria Padilha das Almas, do Cruzeiro e das Sete Catacumbas.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            <strong>No enredo:</strong> Representa a nobreza e o poder de comando feminino.
+                        </p>
+                    </div>
+
+                    <!-- MARIA MULAMBO -->
+                    <div class="card">
+                        <h3 class="card-titulo">Maria Mulambo</h3>
+                        <p class="card-subtitulo">A transcendência da dor</p>
+                        <p class="card-texto">
+                            A história mítica de Maria Mulambo narra a trajetória de uma mulher nascida em berço de ouro que <strong>abandonou a riqueza</strong> para viver um amor verdadeiro e dedicar-se à caridade entre os mais necessitados.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            Por frequentar os locais mais pobres e vestir-se de forma simples para não ser reconhecida, passou a ser chamada de <em>"Mulambo"</em>, título que assumiu como símbolo de sua missão espiritual. Ela é a entidade que <strong>acolhe os marginalizados</strong> e trata as feridas do coração e da alma.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            Manifesta-se em falanges como Maria Mulambo da Lira, da Lixeira e da Estrada.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            <strong>No desfile:</strong> Sua figura evoca a beleza que emerge da simplicidade e da superação do sofrimento.
+                        </p>
+                    </div>
+
+                    <!-- MARIA QUITÉRIA -->
+                    <div class="card">
+                        <h3 class="card-titulo">Maria Quitéria</h3>
+                        <p class="card-subtitulo">A guerreira da encruzilhada</p>
+                        <p class="card-texto">
+                            Embora compartilhe o nome com a heroína da independência do Brasil, a Pombagira Maria Quitéria é um <strong>arquétipo de força e proteção combativa</strong>. Ela é descrita como uma mulher decidida que não teme os desafios e que atua na linha de frente para cortar demandas e proteger seus devotos.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            Suas lendas frequentemente mencionam uma transição da miséria para uma posição de <em>guerreira espiritual</em>, utilizando o conhecimento das ervas e da magia para o bem.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            <strong>No enredo:</strong> Personifica a resistência e a coragem feminina que o enredo busca exaltar.
+                        </p>
+                    </div>
+
+                    <!-- MARIA NAVALHA -->
+                    <div class="card">
+                        <h3 class="card-titulo">Maria Navalha</h3>
+                        <p class="card-subtitulo">A malandragem carioca</p>
+                        <p class="card-texto">
+                            Maria Navalha é uma entidade emblemática que atua na <strong>"Linha dos Malandros"</strong>, sendo considerada a parceira espiritual de Zé Pilintra. Seu arquétipo é inspirado nas mulheres boêmias da Lapa e das zonas portuárias do Rio de Janeiro, que utilizavam a navalha como instrumento de defesa em um ambiente hostil e masculino.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            Ela simboliza a <em>agudeza de espírito</em>, o "jogo de cintura" e a capacidade de circular por todos os territórios sem se comprometer.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            <strong>No enredo:</strong> Representa a conexão da Pombagira com a malandragem e a resistência urbana do Rio.
+                        </p>
+                    </div>
+
+                    <!-- ROSA CAVEIRA -->
+                    <div class="card">
+                        <h3 class="card-titulo">Rosa Caveira</h3>
+                        <p class="card-subtitulo">O mistério da Calunga</p>
+                        <p class="card-texto">
+                            As entidades ligadas ao <strong>"Povo da Calunga"</strong> (cemitério) possuem uma função de transmutação e limpeza espiritual. Rosa Caveira é descrita como uma feiticeira antiga que <em>domina os segredos da vida e da morte</em>, trabalhando muitas vezes ao lado de João Caveira.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            <strong>No enredo:</strong> Mostra que a Pombagira também atua no campo da sabedoria ancestral e da proteção metafísica.
+                        </p>
+                    </div>
+
+                    <!-- SETE CATACUMBAS -->
+                    <div class="card">
+                        <h3 class="card-titulo">Sete Catacumbas</h3>
+                        <p class="card-subtitulo">A quebra de demandas</p>
+                        <p class="card-texto">
+                            A Pombagira Sete Catacumbas é uma <strong>figura séria</strong>, dedicada a "quebrar demandas" e orientar espíritos em transição. Ela atua no campo da sabedoria ancestral e da proteção metafísica.
+                        </p>
+                        <p class="card-texto" style="margin-top: 1rem;">
+                            <em>"Dona Sete Catacumbas é da Em Cima da Hora!"</em> - verso que reforça a identidade da escola com esta poderosa entidade.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <!-- OUTRAS ENTIDADES -->
+                <h3 class="secao-titulo" style="font-size: 2.5rem; text-align: center; margin: 4rem 0 2rem;">Outras entidades e falanges citadas</h3>
+
+                <div class="info-boxes">
+                    <div class="info-box">
+                        <span class="info-box-icon">🌸</span>
+                        <h3 class="info-box-titulo">Pombagira Menina</h3>
+                        <p class="info-box-texto">
+                            Representa a juventude, a vitalidade e a pureza que também detém o conhecimento da magia e da sedução.
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <span class="info-box-icon">🌳</span>
+                        <h3 class="info-box-titulo">Pombagira da Figueira</h3>
+                        <p class="info-box-texto">
+                            Originária de mitos que envolvem a árvore da figueira como ponto de poder espiritual e morada de bruxas.
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <span class="info-box-icon">🌹</span>
+                        <h3 class="info-box-titulo">Colondina, Rosa Negra e Mortalha</h3>
+                        <p class="info-box-texto">
+                            Figuras que representam diferentes matizes da existência feminina e da proteção contra a inveja e a maledicência.
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <span class="info-box-icon">🔮</span>
+                        <h3 class="info-box-titulo">Ciganas e Sete Saias</h3>
+                        <p class="info-box-texto">
+                            Entidades que regem a liberdade de movimento, o comércio, a leitura do destino e a prosperidade material e espiritual.
+                        </p>
+                    </div>
+
+                    <div class="info-box">
+                        <span class="info-box-icon">⚡</span>
+                        <h3 class="info-box-titulo">Pambu Njila e Bombojira</h3>
+                        <p class="info-box-texto">
+                            Os nomes ancestrais que conectam as Pombagiras atuais às raízes africanas de Angola e do Congo.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- TIMELINE / EXPECTATIVAS -->
+    <div class="container">
+        <div class="divider"></div>
+
+        <section class="secao fade-in-section" id="capitulo-6">
+            <div class="secao-header">
+                <div class="secao-label">Capítulo VI</div>
+                <h2 class="secao-titulo">Expectativas estratégicas e preparação para o desfile</h2>
+            </div>
+
+            <p class="texto-conteudo">
+                A Em Cima da Hora será a <strong>segunda escola a desfilar</strong> no sábado de carnaval, <strong>14 de fevereiro de 2026</strong>, integrando a disputa da Série Ouro. O objetivo declarado da diretoria e do patrono Vinícius Drumond é <em>brigar pelo título e pelo retorno ao Grupo Especial</em>, patamar que a escola não atinge há décadas.
+            </p>
+
+            <div class="quote-box">
+                <p class="quote-texto">
+                    "Este será o maior desfile da história da Em Cima da Hora"
+                </p>
+                <p class="quote-autor">— Igor Pitta, Intérprete Oficial</p>
+            </div>
+
+            <p class="texto-conteudo">
+                O intérprete Igor Pitta afirmou com convicção esta declaração, baseando-se na <strong>qualidade do material produzido no barracão</strong> e no engajamento da comunidade.
+            </p>
+
+            <p class="texto-conteudo">
+                O carnavalesco Rodrigo Almeida planeja um <strong>desfile luxuoso e impactante</strong>, utilizando recursos visuais que explorem o contraste entre o vermelho, o preto e o dourado, cores típicas das entidades homenageadas.
+            </p>
+
+            <div class="info-boxes">
+                <div class="info-box">
+                    <span class="info-box-icon">👥</span>
+                    <h3 class="info-box-titulo">1.500 Componentes</h3>
+                    <p class="info-box-texto">
+                        A escola pretende levar cerca de 1.500 componentes para a avenida, distribuídos em setores que contarão a história da Pombagira.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <span class="info-box-icon">🎨</span>
+                    <h3 class="info-box-titulo">Visual impactante</h3>
+                    <p class="info-box-texto">
+                        Exploração do contraste entre vermelho, preto e dourado. Desde raízes africanas até manifestação nas encruzilhadas urbanas.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <span class="info-box-icon">🎯</span>
+                    <h3 class="info-box-titulo">Foco técnico</h3>
+                    <p class="info-box-texto">
+                        Preparação focada em corrigir gargalos de evolução e acabamento de alegorias que prejudicaram a escola em anos anteriores.
+                    </p>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- LINHA DO TEMPO -->
+            <h3 class="secao-titulo" style="text-align: center; margin: 4rem 0 3rem;">Linha do tempo: jornada até a Sapucaí</h3>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marcador"></div>
+                    <div class="timeline-conteudo">
+                        <div class="timeline-data">Junho 2025</div>
+                        <h4 class="timeline-titulo">Enredo original anunciado</h4>
+                        <p class="timeline-texto">
+                            "Socoa-y-Rema – Onde o altar encontra o mar", homenagem a Saquarema assinada por Rodrigo Almeida, explorando belezas naturais e fé no Círio de Nazaré.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marcador"></div>
+                    <div class="timeline-conteudo">
+                        <div class="timeline-data">Julho 2025</div>
+                        <h4 class="timeline-titulo">Mudança estratégica</h4>
+                        <p class="timeline-texto">
+                            Após criteriosa análise interna, escola substitui tema por abordagem voltada às Pombagiras. Busca maior impacto visual e conexão visceral com Cavalcanti.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marcador"></div>
+                    <div class="timeline-conteudo">
+                        <div class="timeline-data">Julho 2025</div>
+                        <h4 class="timeline-titulo">Suspensão da disputa</h4>
+                        <p class="timeline-texto">
+                            Cancelamento temporário das disputas de samba para que compositores pudessem se adequar à nova sinopse.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marcador"></div>
+                    <div class="timeline-conteudo">
+                        <div class="timeline-data">Dezembro 2025</div>
+                        <h4 class="timeline-titulo">Escolha do samba</h4>
+                        <p class="timeline-texto">
+                            Disputa efervescente resulta em união de duas parcerias finalistas. 14 compositores criam "uma grande gira" e "ladainha a céu aberto" carregada de axé.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marcador"></div>
+                    <div class="timeline-conteudo">
+                        <div class="timeline-data">Janeiro 2026</div>
+                        <h4 class="timeline-titulo">Renovação da quadra</h4>
+                        <p class="timeline-texto">
+                            Nova gestão e patrono Vinícius Drumond reformam completamente a quadra. Comunidade retorna motivada com "brilho no olhar".
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marcador"></div>
+                    <div class="timeline-conteudo">
+                        <div class="timeline-data">Janeiro/Fevereiro 2026</div>
+                        <h4 class="timeline-titulo">Ensaios de rua</h4>
+                        <p class="timeline-texto">
+                            Retorno às origens na Rua Laurindo Filho. Carro de som silencia para componentes cantarem sozinhos, demonstrando total assimilação do samba.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marcador"></div>
+                    <div class="timeline-conteudo">
+                        <div class="timeline-data">14 de Fevereiro 2026</div>
+                        <h4 class="timeline-titulo">O grande desfile</h4>
+                        <p class="timeline-texto">
+                            Segunda escola do sábado na Série Ouro. 1.500 componentes levam "o maior desfile da história da Em Cima da Hora" à Marquês de Sapucaí.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- CONCLUSÃO -->
+        <section class="secao fade-in-section" id="conclusao">
+            <div class="secao-header">
+                <div class="secao-label">Considerações Finais</div>
+                <h2 class="secao-titulo">O carnaval como ritual de resistência</h2>
+            </div>
+
+            <div class="quote-box">
+                <p class="quote-texto">
+                    O projeto "Salve Todas as Marias – Laroyê, Pombagiras!" posiciona a Em Cima da Hora como uma das escolas mais aguardadas da Série Ouro em 2026.
+                </p>
+            </div>
+
+            <p class="texto-conteudo">
+                Ao escolher um tema que mergulha no <strong>sagrado feminino</strong> e na <strong>ancestralidade africana</strong>, a agremiação de Cavalcanti não apenas busca o sucesso técnico e as notas dos jurados, mas também cumpre um <em>papel social de relevância</em> ao combater o estigma e a intolerância.
+            </p>
+
+            <p class="texto-conteudo">
+                A união da comunidade em torno deste enredo, aliada a um samba potente e a uma gestão profissional, cria um cenário favorável para que a escola realize um <strong>desfile memorável</strong>.
+            </p>
+
+            <div class="quote-box">
+                <p class="quote-texto">
+                    A trajetória de superação, simbolizada pela troca de enredo e pela renovação da quadra, espelha a própria natureza das Pombagiras: figuras que se refazem na adversidade e que conquistam respeito através da coragem e da autenticidade.
+                </p>
+            </div>
+
+            <p class="texto-conteudo">
+                No sábado de carnaval, a Sapucaí não verá apenas um desfile de samba, mas uma <strong>"grande gira"</strong> de respeito, fé e exaltação à força das mulheres de todos os tempos, sob as bênçãos das Pombagiras e ao som do tambor de Cavalcanti.
+            </p>
+
+            <div style="text-align: center; margin-top: 4rem;">
+                <div class="secao-label">LAROYÊ!</div>
+                <h3 class="secao-titulo" style="font-size: 3rem; margin-top: 1rem;">Salve a força das Marias</h3>
+            </div>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-saudacao">LAROYÊ!</div>
+        <p class="footer-info">Grêmio Recreativo Escola de Samba Em Cima da Hora</p>
+        <p class="footer-info">Cavalcanti - Rio de Janeiro</p>
+        <p class="footer-info">Carnaval 2026 · Série Ouro</p>
+        <div class="divider"></div>
+        <p class="footer-frase-final">
+            "Salve Todas as Marias – Laroyê, Pombagiras!"
+        </p>
+        <p style="margin-top: 2rem; font-size: 0.9rem; color: rgba(245, 241, 232, 0.5);">
+            Uma Análise Multidimensional do Enredo da Em Cima da Hora para o Carnaval de 2026
+        </p>
+    </footer>
+
+    <script>
+        // Função para scroll suave sem abrir external link
+        function scrollToSection(sectionId) {
+            const target = document.getElementById(sectionId);
+            if (target) {
+                const offsetTop = target.offsetTop - 100; // 100px de offset para o menu
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        // Menu - mostrar ao fazer scroll
+        const menu = document.getElementById('menuNav');
+        const menuToggle = document.getElementById('menuToggle');
+        const menuLinks = document.getElementById('menuLinks');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            // Mostrar menu após rolar 300px
+            if (currentScroll > 300) {
+                menu.classList.add('visible');
+            } else {
+                menu.classList.remove('visible');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Toggle menu mobile
+        menuToggle.addEventListener('click', () => {
+            const menuLinksContainer = document.getElementById('menuLinksContainer');
+            menuLinksContainer.classList.toggle('open');
+        });
+
+        // Fechar menu ao clicar em link (mobile)
+        document.querySelectorAll('.menu-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const menuLinksContainer = document.getElementById('menuLinksContainer');
+                menuLinksContainer.classList.remove('open');
+            });
+        });
+
+        // Highlight do link ativo no menu
+        const sections = document.querySelectorAll('section[id], div[id="introducao"]');
+        const menuLinksArray = document.querySelectorAll('.menu-link');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (window.pageYOffset >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            menuLinksArray.forEach(link => {
+                link.classList.remove('active');
+                const href = link.getAttribute('href');
+                if (href && href === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Animação de fade-in ao scroll
+        const observador = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        document.querySelectorAll('.fade-in-section').forEach(el => {
+            observador.observe(el);
+        });
+
+        // Parallax suave no header
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    const scrolled = window.pageYOffset;
+                    const header = document.querySelector('.header-hero');
+                    if (header && scrolled < window.innerHeight) {
+                        header.style.transform = `translateY(${scrolled * 0.4}px)`;
+                        header.style.opacity = 1 - (scrolled / window.innerHeight) * 0.5;
+                    }
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+    </script>
+</body>
+</html>
